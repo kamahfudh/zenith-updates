@@ -84,7 +84,7 @@ full-screen game). You can also update straight away from **Settings → Updates
 ## Privacy
 
 Zenith runs on your PC. It doesn't collect, send or store anything about you anywhere else. Your settings live in
-`%APPDATA%\ZenithNative`. The only internet requests are for weather, lyrics, album art and song recognition, Discord (only if you connect it) and update checks.
+`%APPDATA%\ZenithNative`. The only internet requests are for weather, lyrics, album art, Discord (only if you connect it) and update checks.
 
 ## Uninstall
 
