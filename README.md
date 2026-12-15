@@ -2,7 +2,7 @@
 
 # Zenith
 
-**A dynamic island and a modern taskbar for Windows 11.**
+**A notch-style pill and a modern taskbar for Windows 11.**
 
 Your music, prayer times, weather, timers, messages and system stats in one smooth glass island,
 plus a taskbar you can put on any edge, style your way and still use like the one you know.
@@ -19,8 +19,8 @@ plus a taskbar you can put on any edge, style your way and still use like the on
 
 ## What is Zenith?
 
-Zenith brings a **dynamic island** to Windows. It's a small pill at the top of your screen (or docked to the left or
-right) that grows into a full panel when you hover over it. Alongside it, Zenith can replace the **Windows taskbar**
+Zenith adds a **notch-style pill** to Windows. It sits at the top of your screen (or docked to the left or
+right) and grows into a full panel when you hover over it. Alongside it, Zenith can replace the **Windows taskbar**
 with its own glass taskbar that keeps everything you rely on: pinned apps, jump lists, the tray, Windows' flyouts
 and keyboard shortcuts.
 
